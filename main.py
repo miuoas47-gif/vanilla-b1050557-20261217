@@ -1,17 +1,25 @@
 #!/usr/bin/env python3
-"""Write a luxury vanilla-coffee room scent recipe to entry.txt."""
+"""Write a short vanilla-coffee room scent recipe to entry.txt."""
+
 import os
 from pathlib import Path
 
-RECIPE = """Luxury Vanilla Coffee Room Scent
+RECIPE = """Vanilla-Coffee Room Scent
+A quiet cafe at dusk: warm vanilla in toasted coffee, a whisper of
+cinnamon and orange. Cozy, sweet, never cloying.
 
-Ingredients: 750 ml water, 2 tbsp whole coffee beans, 1 tbsp ground coffee, 1 vanilla pod, split (or 2 tsp vanilla extract), 1 cinnamon stick, 2 strips orange peel, 1 tsp brown sugar.
+You need: 1 tsp vanilla extract, 2 tbsp ground coffee, 1/2 tsp cinnamon,
+1 strip orange peel, 1 cup (240 ml) water, small saucepan.
 
-Method: Add everything to a small saucepan. Bring to a gentle boil, then reduce to the lowest simmer. Top up with hot water every 20-30 minutes; the scent lasts 2-3 hours. Cool, strain, and re-simmer once the next day to refresh it.
+1. Add water, coffee, cinnamon and peel to the pan; stir.
+2. Simmer on lowest heat 10 minutes, lid ajar; do not boil.
+3. Off the heat, stir in vanilla; rest 5 minutes.
+4. Place the warm pan, or a heatproof bowl of it, in the room. Top up
+   with hot water as it cools, up to 2 hours; reheat once next day.
+5. Compost or discard the grounds.
 
-Scent: warm roasted coffee first, then creamy vanilla, soft spice, and a bright citrus lift - like a quiet cafe in winter.
-
-Safety: simmer pot only; never leave unattended, keep away from children and pets; not for skin and do not drink.
+Safety: never leave it simmering unattended; keep from children, pets
+and fabrics; ventilate if too strong.
 """
 
 
